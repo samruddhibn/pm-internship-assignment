@@ -2,7 +2,7 @@
 Build an MVP on Spotify that lets listeners discover and book nearby concerts based on their listening and city. Home shelf, Artist-page block, event detail and external ticket handoff.
 
 ## Linked docs
-- [PRD](https://github.com/__REPO__/blob/main/docs/PRD.md)
+- [PRD](https://github.com/samruddhibn/pm-internship-assignment/blob/main/docs/PRD.md)
 
 ## Child tasks
 - [ ] #2 Design: wireframes, flows and edge states

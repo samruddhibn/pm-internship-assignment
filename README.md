@@ -17,9 +17,9 @@
 - 📄 [Full PRD](docs/PRD.md)
 - 🖼️ [Wireframes (PNG exports)](wireframes/) · [Figma source](https://www.figma.com/design/ny7nKuGrC1poJKs9StPfBw)
 - 🗂️ [Backlog source files](backlog/) (issue bodies used to seed GitHub)
-- 🐞 Issues board: `https://github.com/<your-username>/<repo>/issues`
-- 🏁 Milestones: `https://github.com/<your-username>/<repo>/milestones`
-- 🎯 Epic: `https://github.com/<your-username>/<repo>/issues/1`
+- 🐞 Issues board: `https://github.com/samruddhibn/pm-internship-assignment/issues`
+- 🏁 Milestones: `https://github.com/samruddhibn/pm-internship-assignment/milestones`
+- 🎯 Epic: `https://github.com/samruddhibn/pm-internship-assignment/issues/1`
 
 ## Wireframes preview
 
