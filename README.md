@@ -1,6 +1,6 @@
 # Spotify: Local Live Music Discovery (MVP)
 
-> PM internship take-home · Author: Samruddhi "Stavy" Naikawadi
+> PM internship take-home · Author: Samruddhi Naikawadi
 
 ## 60-second summary
 
